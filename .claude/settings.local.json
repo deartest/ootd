@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(npx skills *)",
+      "Read(//c/Users/Administrator/.claude/**)",
+      "WebFetch(domain:modao.cc)",
+      "Bash(python3 -c \"from PIL import Image; print\\('pillow ok'\\)\")",
+      "Bash(cp \"/e/git_code/ootd/产品原型.png\" /e/git_code/ootd/prototype.png)",
+      "Bash(cp \"/e/git_code/ootd/未命名白板.png\" /e/git_code/ootd/whiteboard.png)",
+      "Bash(node *)",
+      "Bash(npm install *)",
+      "Bash(npm --version)",
+      "Bash(/find-skill fastapi *)",
+      "Bash(pip3 --version)",
+      "Bash(curl -s http://localhost:3001/api/health)",
+      "Bash(curl -s -X POST http://localhost:3001/api/pipeline/run -F \"image=@/e/git_code/ootd/prototype.png\")",
+      "Bash(npx vite *)",
+      "Bash(taskkill //F //IM node.exe)",
+      "Bash(npx concurrently *)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code}\" http://localhost:5173)",
+      "Bash(npm run *)",
+      "Bash(where ffmpeg *)",
+      "Bash(curl -s -X POST http://localhost:3001/api/pipeline/run -F \"image=@/e/git_code/ootd/test.png\")",
+      "Bash(gh auth *)",
+      "Bash(git config *)",
+      "Bash(git init *)",
+      "Bash(npm uninstall *)",
+      "Bash(where gh.exe)",
+      "Bash(where git *)",
+      "Bash(winget install *)",
+      "Bash(/c/Program Files/GitHub CLI/gh.exe auth *)",
+      "Bash(git remote *)",
+      "Bash(git add *)"
+    ]
+  }
+}

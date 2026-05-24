@@ -1,0 +1,7 @@
+node_modules/
+dist/
+uploads/*.jpg
+uploads/*.mp4
+uploads/*.txt
+*.traineddata
+.DS_Store
